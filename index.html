@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bharath Neelakanta · GTA Menu Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.cdnfonts.com/css/pricedown"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="scene-loading" data-scene="home">
+    <audio id="bgm" loop></audio>
+    <audio id="sfx-hover"></audio>
+    <audio id="sfx-click"></audio>
+    <audio id="sfx-loading"></audio>
+
+    <div class="loading-screen" data-loading-screen>
+      <div class="loading-panels">
+        <div class="loading-panel">
+          <div class="panel__art panel__art--one"></div>
+          <p>PMO Story Mode</p>
+        </div>
+        <div class="loading-panel">
+          <div class="panel__art panel__art--two"></div>
+          <p>Contracts Online</p>
+        </div>
+        <div class="loading-panel">
+          <div class="panel__art panel__art--three"></div>
+          <p>Freemode Missions</p>
+        </div>
+      </div>
+      <div class="loading-meta">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="loading-tip" data-loading-tip>Loading...</p>
+        <div class="loading-progress"><span></span></div>
+      </div>
+    </div>
+
+    <div class="noise-overlay"></div>
+    <div class="parallax">
+      <div
+        class="parallax__layer parallax__layer--day"
+        style="background-image: url('assets/images/city-day.svg')"
+        data-parallax="0.1"
+      ></div>
+      <div
+        class="parallax__layer parallax__layer--night"
+        style="background-image: url('assets/images/city-night.svg')"
+        data-parallax="0.2"
+      ></div>
+    </div>
+    <div class="scanline-layer" data-scanlines></div>
+
+    <header class="menu-header">
+      <div class="logo-lockup">
+        <span class="logo-mark">BN</span>
+        <div>
+          <p class="logo-eyebrow">Project Coordinator · Tech Professional</p>
+          <p class="logo-title">Bharath Neelakanta</p>
+        </div>
+      </div>
+      <div class="menu-actions">
+        <button class="menu-action" data-trigger="music">Toggle Music</button>
+        <button class="menu-action" data-trigger="scanline">Scanlines</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="screen screen--home">
+        <div class="home__title">
+          <span>grand</span>
+          <span>career</span>
+          <span>portfolio</span>
+        </div>
+        <div class="home__grid">
+          <div class="menu-card">
+            <p class="menu-card__eyebrow">Story Selection</p>
+            <div class="menu-buttons">
+              <button class="menu-button" data-target="about" data-sfx>
+                <span>Start Story</span>
+                <small>Character Bio</small>
+              </button>
+              <button class="menu-button" data-target="projects" data-sfx>
+                <span>Missions</span>
+                <small>Project Logs</small>
+              </button>
+              <button class="menu-button" data-target="skills" data-sfx>
+                <span>Stats</span>
+                <small>Skill Sheet</small>
+              </button>
+              <button class="menu-button" data-target="contact" data-sfx>
+                <span>Map</span>
+                <small>Contact HQ</small>
+              </button>
+            </div>
+          </div>
+          <div class="menu-card menu-card--status">
+            <p class="menu-card__eyebrow">Current save</p>
+            <ul class="status-list">
+              <li>
+                <span>Campaign</span>
+                <strong>PMO Story Mode</strong>
+              </li>
+              <li>
+                <span>Progress</span>
+                <strong>86%</strong>
+              </li>
+              <li>
+                <span>Difficulty</span>
+                <strong>Legendary</strong>
+              </li>
+              <li>
+                <span>Location</span>
+                <strong>Bengaluru, India</strong>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-card menu-card--spinner">
+            <p class="menu-card__eyebrow">Loading queue</p>
+            <div class="home-spinner">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="menu-card__tip" data-random-tip>Tip incoming...</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="screen screen--character">
+        <div class="character-card">
+          <div class="character-photo">
+            <img
+              src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+              alt="Cartoon style portrait of Bharath Neelakanta"
+            />
+            <span class="photo-frame">PMO • 5 YRS XP</span>
+          </div>
+          <div class="character-info">
+            <p class="label">Character</p>
+            <h2>Bharath Neelakanta</h2>
+            <p class="bio">
+              PMO Operations, invoicing lead, and data ritualist. Known for
+              orchestrating AR/AP, onboarding, and analytics across Randstad
+              Digital and Accenture managed services.
+            </p>
+            <ul class="traits">
+              <li>Client Coordination</li>
+              <li>Financial Governance</li>
+              <li>PMO Ops Tickets</li>
+              <li>Risk Escalations</li>
+            </ul>
+            <div class="character-meta">
+              <p>Languages: EN · HI · TA · KN</p>
+              <p>Special: Mission dashboards & SAP rituals</p>
+            </div>
+          </div>
+        </div>
+        <div class="mission-brief">
+          <p class="label">Mission Brief</p>
+          <h3>Role dossier</h3>
+          <p>
+            Craft daily/weekly/fortnightly intelligence packets, approve
+            timesheets, secure VMS access, and keep leadership synced through
+            interactive dashboards.
+          </p>
+          <ul>
+            <li>Randstad Digital · PMO Consultant (2023 — Present)</li>
+            <li>Accenture India · PMO (2022 — 2023)</li>
+            <li>Bachelor of Computer Application · BU</li>
+            <li>Lean Six Sigma White + Yellow Belt · PM Essentials</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="screen screen--missions">
+        <div class="screen__header">
+          <p class="eyebrow">Mission logs</p>
+          <h2>Operations board</h2>
+        </div>
+        <div class="missions-grid">
+          <article class="mission-card" data-difficulty="Hard">
+            <div class="mission-card__header">
+              <p>Mission</p>
+              <strong>Randstad · Portfolio Ops</strong>
+            </div>
+            <ul>
+              <li><span>Difficulty</span><strong>Hard</strong></li>
+              <li><span>Completion</span><strong>78%</strong></li>
+              <li><span>XP Reward</span><strong>+4800</strong></li>
+            </ul>
+            <p>
+              Review timesheets, draft work orders, maintain dashboards, and
+              route risks across multiple client engagements.
+            </p>
+          </article>
+          <article class="mission-card" data-difficulty="Extreme">
+            <div class="mission-card__header">
+              <p>Mission</p>
+              <strong>Accenture · SAP Managed</strong>
+            </div>
+            <ul>
+              <li><span>Difficulty</span><strong>Extreme</strong></li>
+              <li><span>Completion</span><strong>94%</strong></li>
+              <li><span>XP Reward</span><strong>+5600</strong></li>
+            </ul>
+            <p>
+              Control Fieldglass SOWs, deliver SAP Analytics Cloud packs, run
+              staffing portals, and ship KPI intelligence worldwide.
+            </p>
+          </article>
+          <article class="mission-card" data-difficulty="Normal">
+            <div class="mission-card__header">
+              <p>Mission</p>
+              <strong>Analytics & Dashboards</strong>
+            </div>
+            <ul>
+              <li><span>Difficulty</span><strong>Normal</strong></li>
+              <li><span>Completion</span><strong>65%</strong></li>
+              <li><span>XP Reward</span><strong>+3200</strong></li>
+            </ul>
+            <p>
+              Build Power BI stories, Excel pivots, and service-provider cockpit
+              queries for exec-ready clarity.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="screen screen--heist">
+        <div class="screen__header">
+          <p class="eyebrow">Heist Board</p>
+          <h2>Career timeline</h2>
+        </div>
+        <div class="heist-board">
+          <div class="board-note board-note--one">
+            <h3>Randstad Digital</h3>
+            <p>PMO Consultant · Dec 2023 — Present</p>
+            <ul>
+              <li>Time reporting approvals</li>
+              <li>Financial governance</li>
+              <li>Project setup + VMS access</li>
+            </ul>
+          </div>
+          <div class="board-note board-note--two">
+            <h3>Accenture India</h3>
+            <p>PMO · Mar 2022 — Sep 2023</p>
+            <ul>
+              <li>SAP Analytics Cloud packs</li>
+              <li>Fieldglass + Smart Supply</li>
+              <li>Global staffing rituals</li>
+            </ul>
+          </div>
+          <div class="board-note board-note--three">
+            <h3>Core Abilities</h3>
+            <p>Operational advantages</p>
+            <ul>
+              <li>Mission dashboards</li>
+              <li>Risk escalation loops</li>
+              <li>Client comm choreography</li>
+            </ul>
+          </div>
+          <span class="board-string board-string--one"></span>
+          <span class="board-string board-string--two"></span>
+          <span class="board-string board-string--three"></span>
+        </div>
+      </section>
+
+      <section id="skills" class="screen screen--stats">
+        <div class="screen__header">
+          <p class="eyebrow">Player Stats</p>
+          <h2>Abilities & perks</h2>
+        </div>
+        <div class="stats-panel">
+          <div class="stat">
+            <span>Stamina</span>
+            <div class="stat-bar" data-value="90"><span></span></div>
+          </div>
+          <div class="stat">
+            <span>Driving</span>
+            <div class="stat-bar" data-value="72"><span></span></div>
+          </div>
+          <div class="stat">
+            <span>Shooting</span>
+            <div class="stat-bar" data-value="60"><span></span></div>
+          </div>
+          <div class="stat">
+            <span>Strength</span>
+            <div class="stat-bar" data-value="80"><span></span></div>
+          </div>
+          <div class="stat">
+            <span>Intelligence</span>
+            <div class="stat-bar" data-value="96"><span></span></div>
+          </div>
+          <div class="stat">
+            <span>Special Ability</span>
+            <div class="stat-bar" data-value="88"><span></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="screen screen--map">
+        <div class="screen__header">
+          <p class="eyebrow">GPS</p>
+          <h2>Contact control</h2>
+        </div>
+        <div class="map-grid">
+          <div class="map-visual">
+            <div class="radar">
+              <span class="pulse pulse--one"></span>
+              <span class="pulse pulse--two"></span>
+              <span class="marker"></span>
+            </div>
+            <p>HQ: Bengaluru · Coordinates locked.</p>
+          </div>
+          <form class="gta-phone" data-contact>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required placeholder="Caller ID" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input
+                type="email"
+                name="email"
+                required
+                placeholder="rockstar@studio.com"
+              />
+            </label>
+            <label>
+              <span>Mission Brief</span>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Drop intel..."
+                required
+              ></textarea>
+            </label>
+            <button type="submit" class="menu-button" data-sfx>
+              Send Signal
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" data-toast>
+      <span class="siren"></span>
+      <p data-toast-text></p>
+    </div>
+
+    <footer class="footer">
+      <p>© <span data-year></span> Bharath Neelakanta · GTA menu experiment</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
